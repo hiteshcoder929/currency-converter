@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="w-full min-h-screen">
+    <main class="bg-gray-600 w-full min-h-screen flex flex-col justify-center items-center p-4">
+
+        <h1 class="text-2xl md:text-3xl text-white mb-6 text-center">
+            Currency Converter
+        </h1>
+
+        <div id="container" class="bg-cyan-400 w-full max-w-4xl rounded-lg p-4">
+
+            <!-- Responsive layout -->
+            <div id="input" class="flex flex-col md:flex-row gap-4">
+
+                <!-- FROM -->
+                <div
+                    class="flex flex-col sm:flex-row justify-between items-center bg-sky-200 rounded-md w-full p-4 gap-4">
+
+                    <div class="flex flex-col w-full">
+                        <h3 class="text-black text-lg">From</h3>
+                        <input id="from-Amount" class="text-black text-lg w-full p-2 rounded border bg-cyan-200 "
+                            value="1" type="number" min="0">
+                    </div>
+
+                    <div class="w-full sm:w-auto px-5">
+                        <div class="image1" ><img  src="https://flagsapi.com/US/shiny/64.png"></div>
+                        <select id="fromSelect" class="w-full sm:w-auto
+                            bg-linear-to-r from-blue-500 to-indigo-600
+                            text-white font-semibold
+                            px-4 py-2
+                            rounded-lg
+                            border border-white/20
+                            shadow-md
+                            outline-none
+                            focus:ring-2 focus:ring-white/50
+                            hover:scale-105 transition duration-200 cursor-pointer">
+
+                            <option value="usd" class="text-black" selected>USD</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- TO -->
+                <div
+                    class="flex flex-col sm:flex-row justify-between items-center bg-sky-200 rounded-md w-full p-4 gap-4">
+
+                    <div class="flex flex-col w-full">
+                        <h3 class="text-black text-lg">To</h3>
+                        <input id="to-Amount" class="text-black text-lg w-full p-2 rounded border bg-cyan-200" value=""
+                            type="number" readonly>
+                        <div class="en-Us"></div>
+                    </div>
+
+                    <div class="w-full sm:w-auto px-5">
+                        <div class="image2" ><img  src="https://flagsapi.com/IN/shiny/64.png"></div>
+                        <select id="toSelect" class="w-full sm:w-auto
+                                    bg-linear-to-r from-blue-500 to-indigo-600
+                                    text-white font-semibold
+                                    px-4 py-2
+                                    rounded-lg
+                                    border border-white/20
+                                    shadow-md
+                                    outline-none
+                                    focus:ring-2 focus:ring-white/50
+                                    hover:scale-105 transition duration-200 cursor-pointer">
+
+                            <option value="inr" class="text-black" selected>INR</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="code.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
